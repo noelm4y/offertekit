@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Probeer OfferteKit: een open-source offerteformulier voor Nederlandse bedrijfswebsites.">
+  <title>OfferteKit — een helder begin voor elke aanvraag</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#request">Naar het formulier</a>
+  <header><a class="brand" href="./">offerte<span>kit</span><span class="dot">.</span></a><a href="https://github.com/noelm4y/offertekit">Code op GitHub ↗</a></header>
+  <main>
+    <section class="intro" aria-labelledby="title">
+      <p class="eyebrow">OPEN SOURCE · GEBOUWD VOOR HET MKB</p>
+      <h1 id="title">Een goede aanvraag begint met een <em>heldere vraag.</em></h1>
+      <p class="lead">Een klein, herbruikbaar offerteformulier voor Nederlandse bedrijfswebsites. Zonder ingewikkelde installatie.</p>
+      <div class="notes"><p><strong>01 / Eenvoudig</strong><br>Gewoon HTML, CSS en JavaScript.</p><p><strong>02 / In jouw handen</strong><br>Geen trackers, accounts of externe scripts.</p><p><strong>03 / Vrij te gebruiken</strong><br>Pas de code aan voor jouw project.</p></div>
+      <p class="demo-note">Dit is een demo. Je gegevens blijven in dit tabblad. Er wordt niets verzonden of automatisch opgeslagen. Je kunt zelf een tekstbestand downloaden.</p>
+    </section>
+    <section class="card" aria-labelledby="form-title">
+      <p class="eyebrow">PROBEER HET ZELF</p><h2 id="form-title">Vertel over je project.</h2><p>Alle velden zijn verplicht, behalve bedrijfsnaam.</p>
+      <noscript><p>Schakel JavaScript in om deze lokale demo te gebruiken. Het formulier verstuurt niets.</p></noscript>
+      <form id="request" novalidate>
+        <fieldset id="fields" disabled>
+          <legend class="sr-only">Gegevens voor je offerteaanvraag</legend>
+          <div class="row"><div><label for="name">Naam</label><input id="name" name="name" autocomplete="name" maxlength="100" required aria-describedby="name-error"><p class="error" id="name-error"></p></div><div><label for="company">Bedrijfsnaam <span>(optioneel)</span></label><input id="company" name="company" autocomplete="organization" maxlength="150" aria-describedby="company-error"><p class="error" id="company-error"></p></div></div>
+          <label for="email">E-mailadres</label><input id="email" name="email" type="email" autocomplete="email" maxlength="254" required aria-describedby="email-error"><p class="error" id="email-error"></p>
+          <label for="service">Waar gaat je vraag over?</label><select id="service" name="service" required aria-describedby="service-error"><option value="">Kies een dienst</option></select><p class="error" id="service-error"></p>
+          <label for="message">Wat wil je laten maken of verbeteren?</label><textarea id="message" name="message" rows="5" minlength="20" maxlength="4000" required aria-describedby="message-hint message-error"></textarea><small id="message-hint">Minimaal 20 tekens. Deel geen wachtwoorden of gevoelige informatie.</small><p class="error" id="message-error"></p>
+          <button type="submit">Maak een samenvatting <span aria-hidden="true">↗</span></button>
+        </fieldset>
+      </form>
+      <p id="status" role="status" aria-live="polite"></p>
+      <section id="result" hidden aria-labelledby="result-title"><h3 id="result-title" tabindex="-1">Je samenvatting</h3><p>Nog niets verzonden. Controleer je tekst en download deze voor eigen gebruik.</p><pre id="summary"></pre><button id="download" type="button">Download als .txt</button></section>
+    </section>
+  </main>
+  <footer><span>OfferteKit / v0.1</span><span>Een kleine basis. Ruimte voor jouw ideeën.</span><a href="https://github.com/noelm4y/offertekit/blob/main/LICENSE">MIT-licentie</a></footer>
+</body>
+</html>
