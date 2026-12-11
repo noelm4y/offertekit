@@ -6,6 +6,8 @@ A small, dependency-free quote-request toolkit for Dutch small-business websites
 
 **Status: early v0.1.0.** This is a new project, with no established adoption or production track record. The initial implementation was built with AI assistance. Feedback and real-world testing are welcome.
 
+[Try the live demo](https://noelm4y.github.io/offertekit/demo/)
+
 ## What's included
 
 - A responsive Dutch form demo with visible labels, inline errors, keyboard focus handling and a live status message.
